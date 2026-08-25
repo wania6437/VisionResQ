@@ -1,0 +1,32 @@
+{
+  "base_url": "/api",
+  "workflow": [
+    "imagery upload -> Gemini damage analysis",
+    "AI finding -> human verification",
+    "AI finding + field observation -> conflict detection",
+    "zones -> priority scoring",
+    "resources + priority zones -> mission planner",
+    "verified data -> report",
+    "all important actions -> audit"
+  ],
+  "endpoints": {
+    "health": "GET /api/health/",
+    "dashboard": "GET /api/dashboard/summary/",
+    "imagery_analyze": "POST /api/imagery/analyze/",
+    "imagery_verify": "POST /api/imagery/{id}/verify/",
+    "field_observations": "GET|POST /api/field-observations/",
+    "conflict_detect": "POST /api/conflicts/detect/",
+    "conflict_resolve": "POST /api/conflicts/{id}/resolve/",
+    "zones": "GET|POST|PATCH|DELETE /api/zones/",
+    "priority_recalculate": "POST /api/priority/recalculate/",
+    "priority_zones": "GET /api/priority/zones/",
+    "infrastructure": "GET|POST|PATCH|DELETE /api/infrastructure/",
+    "resources": "GET|POST|PATCH|DELETE /api/resources/",
+    "mission_plan": "POST /api/missions/plan/",
+    "missions": "GET|POST|PATCH|DELETE /api/missions/",
+    "communications": "GET|POST|PATCH|DELETE /api/communications/",
+    "reports_generate": "POST /api/reports/generate/",
+    "reports": "GET /api/reports/",
+    "audit": "GET /api/audit/"
+  }
+}
